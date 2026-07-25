@@ -1,0 +1,14 @@
+C:\Users\luca\Documents\New project\src\main\java\workshop\exception\Alertable.java
+C:\Users\luca\Documents\New project\src\main\java\workshop\exception\ExceptionReport.java
+C:\Users\luca\Documents\New project\src\main\java\workshop\exception\ManualScanAlertable.java
+C:\Users\luca\Documents\New project\src\main\java\workshop\manager\WorkshopManager.java
+C:\Users\luca\Documents\New project\src\main\java\workshop\model\AGVCartDevice.java
+C:\Users\luca\Documents\New project\src\main\java\workshop\model\CNCDevice.java
+C:\Users\luca\Documents\New project\src\main\java\workshop\model\Device.java
+C:\Users\luca\Documents\New project\src\main\java\workshop\model\DeviceStatus.java
+C:\Users\luca\Documents\New project\src\main\java\workshop\model\ExceptionType.java
+C:\Users\luca\Documents\New project\src\main\java\workshop\model\RobotArmDevice.java
+C:\Users\luca\Documents\New project\src\main\java\workshop\model\WorkOrder.java
+C:\Users\luca\Documents\New project\src\main\java\workshop\notify\MaintenanceWorker.java
+C:\Users\luca\Documents\New project\src\main\java\workshop\notify\MaterialHandler.java
+C:\Users\luca\Documents\New project\src\main\java\workshop\notify\Notifiable.java

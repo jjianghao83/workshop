@@ -1,0 +1,14 @@
+workshop\notify\MaterialHandler.class
+workshop\model\AGVCartDevice.class
+workshop\model\ExceptionType.class
+workshop\model\CNCDevice.class
+workshop\model\DeviceStatus.class
+workshop\model\Device.class
+workshop\model\RobotArmDevice.class
+workshop\notify\Notifiable.class
+workshop\exception\Alertable.class
+workshop\exception\ExceptionReport.class
+workshop\exception\ManualScanAlertable.class
+workshop\manager\WorkshopManager.class
+workshop\model\WorkOrder.class
+workshop\notify\MaintenanceWorker.class
